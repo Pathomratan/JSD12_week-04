@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Ex5.</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#f8f9fa] min-h-screen p-8 md:p-16">
+
+    <!-- Container with 1px black border -->
+    <div class="max-w-7xl mx-auto border border-black p-8 md:p-12 bg-white">
+        
+        <!-- Header Section -->
+        <header class="mb-12">
+            <p class="text-[10px] font-bold tracking-widest text-gray-700 uppercase mb-4">Breadth, Depth & Durability</p>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#0d1b2a] max-w-3xl leading-tight">
+                Our impact comes from advancing three areas simultaneously
+            </h1>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
+            
+            <!-- Breadth Column (Red Border) -->
+            <div class="border border-[#e57373] p-6 flex flex-col gap-6">
+                <h2 class="text-3xl font-bold text-[#0d1b2a]">Breadth</h2>
+                <p class="text-gray-600 text-xs leading-relaxed">Our annual and cumulative volume of graduates around the world</p>
+                
+                <div class="space-y-6">
+                    <div>
+                        <div class="bg-[#3b7ac2] text-white text-4xl font-extrabold py-5 px-6 rounded-2xl w-full text-center">
+                            130,663
+                        </div>
+                        <p class="mt-2 text-xs font-bold text-[#0d1b2a] leading-snug">graduates across 17 countries since launching in 2015</p>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-[#3b7ac2] text-white text-4xl font-extrabold py-5 px-6 rounded-2xl w-full text-center">
+                            405,055
+                        </div>
+                        <p class="mt-2 text-xs font-bold text-[#0d1b2a] leading-snug">family members indirectly supported</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Depth Column (Red Border) -->
+            <div class="border border-[#e57373] p-6 flex flex-col gap-6">
+                <h2 class="text-3xl font-bold text-[#0d1b2a]">Depth</h2>
+                <p class="text-gray-600 text-xs leading-relaxed">Our employment and income outcomes within 3 and 6 months of program completion</p>
+                
+                <div class="space-y-6">
+                    <div>
+                        <div class="bg-[#5cb85c] text-[#0d1b2a] text-4xl font-extrabold py-5 px-10 rounded-full inline-block">
+                            82%
+                        </div>
+                        <p class="mt-2 text-xs font-bold text-[#0d1b2a] leading-snug">of graduates placed in jobs within six months of program completion (73% at three months)</p>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-[#5cb85c] text-[#0d1b2a] text-4xl font-extrabold py-5 px-6 rounded-3xl inline-block">
+                            $1.5 billion
+                        </div>
+                        <p class="mt-2 text-xs font-bold text-[#0d1b2a] leading-snug">in cumulative wages earned by graduates since 2015</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Durability Column (Red Border) -->
+            <div class="border border-[#e57373] p-6 flex flex-col gap-6">
+                <h2 class="text-3xl font-bold text-[#0d1b2a]">Durability</h2>
+                <p class="text-gray-600 text-xs leading-relaxed">Sustained employment, income, and well-being outcomes over time. <br><strong>Our alumni 2-5 years after graduation:</strong></p>
+                
+                <div class="flex gap-2">
+                    <div class="flex-1">
+                        <div class="bg-[#f0ad4e] text-[#0d1b2a] text-2xl font-extrabold p-3 rounded-xl text-center leading-none h-16 flex items-center justify-center">76%</div>
+                        <p class="mt-2 text-[9px] font-bold text-[#0d1b2a] leading-tight">continue to be employed</p>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-[#f0ad4e] text-[#0d1b2a] text-2xl font-extrabold p-3 rounded-xl text-center leading-none h-16 flex items-center justify-center">58%</div>
+                        <p class="mt-2 text-[9px] font-bold text-[#0d1b2a] leading-tight">earn a living wage (20% above minimum wage)</p>
+                    </div>
+                    <div class="flex-1">
+                        <div class="bg-[#f0ad4e] text-[#0d1b2a] text-2xl font-extrabold p-3 rounded-xl text-center leading-none h-16 flex items-center justify-center">36%</div>
+                        <p class="mt-2 text-[9px] font-bold text-[#0d1b2a] leading-tight">are able to save money</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Button Section -->
+        <div class="mt-4">
+            <a href="#" class="inline-flex items-center gap-2 bg-white px-8 py-3 rounded-md font-bold text-sm border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-none">
+                More impact 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
